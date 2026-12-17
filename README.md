@@ -27,6 +27,8 @@
 
 Groq와 Google Gemini를 OpenAI 호환 API 하나로 묶은 채팅·모델 비교 웹 앱입니다.
 
+$\color{red}{\textsf{※ 개인 계정용이라 접속하면 전체 구성만 확인할 수 있습니다.}}$
+
 - **AI** · Groq API, Google Gemini API. 한 제공사가 실패하면 다른 제공사로 자동 전환(fallback)
 - **Web** · React 19, Express 5, TypeScript
 - **Cloud** · Render 배포
@@ -36,6 +38,8 @@ Groq와 Google Gemini를 OpenAI 호환 API 하나로 묶은 채팅·모델 비�
 ### 업무 말투 변환기 · Gemini CLI 실습 앱
 
 편하게 쓴 메시지를 상사·동료·고객사에게 보낼 비즈니스 말투로 바꿔 주는 웹 앱입니다. Gemini CLI로 만든 실습 예제이고, 개발 과정과 실습 교안을 저장소에 함께 두었습니다.
+
+$\color{red}{\textsf{※ 유료 서비스 제한으로 현재 서비스를 막아 두었습니다.}}$
 
 - **AI** · Google Gemini API (gemini-2.5-flash, 실패하면 다음 모델로 전환), 개발은 Gemini CLI
 - **Web** · HTML, CSS, JavaScript, Python
