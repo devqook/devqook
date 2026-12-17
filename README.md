@@ -23,6 +23,39 @@
 
 ## Projects
 
+### Thingcoding · 웹 기반 아두이노 코딩·회로 IDE
+
+브라우저에서 아두이노 회로를 그리고 코드를 작성·컴파일하는 교육용 웹 서비스입니다. 2017년에 만든 서비스에 2026년 12월 Claude Code와 함께 기능을 추가하고 개선했습니다.
+
+- **AI** · Claude Code (AI 코딩 도구)로 기능 추가와 개선 작업
+- **추가** · 회로 시뮬레이터(시리얼 모니터·플로터, 전압 측정, 배선 실수 안내), 아두이노 여러 대 동시 시뮬레이션과 보드 간 시리얼 통신, 나노·프로 미니·메가 2560 보드, 센서·모터 등 부품과 예제, PWA 설치
+- **개선** · 휴대폰·터치 화면 지원, 정적 리소스 캐시와 로딩 속도, 회원 탈퇴 API 본인 확인, 요청 로그, 관리자 화면 개편
+- **Web** · Java 8, Spring Boot, JPA, WebSocket
+- **Cloud** · OCI VM에서 Docker Compose (메인, 관리자, Nginx)로 운영, Oracle DB
+
+[서비스 보기](https://thing.qook.io/) · [인프라 GitHub](https://github.com/atoplanet/thingcoding_infra) · 본체는 비공개 저장소
+
+### Weiple Jobhub · 외국인 채용 플랫폼
+
+한국에서 일하려는 외국인을 위한 채용 플랫폼이자 기업 리뷰 서비스입니다.
+
+- **AI** · OpenAI Responses API (gpt-4.1-mini)로 자기소개 검토, 면접 리포트, 채용공고 초안, 추천서 작성 도움 제공
+- **Web** · Java 17, Spring Boot 3.3, PostgreSQL
+- **Cloud** · Amazon Lightsail 운영, GitHub Actions 배포
+
+[서비스 보기](https://jobhub.weiple.co.kr/) · 비공개 저장소
+
+### Qook VQD · 국내 주식 분석 대시보드
+
+한국투자증권 시세와 OpenDART 재무 데이터를 연동해 코스피·코스닥에서 최대 30개 후보 종목을 선별하고, 종목별 가치·퀄리티·배당 지표를 비교합니다.
+
+- **Web** · Next.js 15, React 19, TypeScript
+- **Data** · KIS Open API 시세, OpenDART 재무제표, FISIS 금융업 자본비율
+- **DB** · Supabase (PostgreSQL)에 종목별 시세 이력을 저장하고 재무평가 결과를 캐싱
+- **Cloud** · Vercel 배포, Vercel Cron으로 평일 장 마감 후 시세 자동 갱신
+
+[서비스 보기](https://qook-vqd.vercel.app/) · [GitHub](https://github.com/qooklab/qook-vqd)
+
 ### qook LLM 플레이그라운드 · 무료 LLM 통합 API와 채팅
 
 Groq와 Google Gemini를 OpenAI 호환 API 하나로 묶은 채팅·모델 비교 웹 앱입니다.
@@ -46,39 +79,6 @@ $\color{red}{\textsf{※ 유료 서비스 제한으로 현재 서비스를 막�
 - **Cloud** · Firebase Hosting, Cloud Functions (서울 리전)
 
 [서비스 보기](https://jemini-cli-1127-3b7cf.firebaseapp.com/) · [GitHub](https://github.com/qooklab/Gemini_CLI_APP_Ex1)
-
-### Qook VQD · 국내 주식 분석 대시보드
-
-한국투자증권 시세와 OpenDART 재무 데이터를 연동해 코스피·코스닥에서 최대 30개 후보 종목을 선별하고, 종목별 가치·퀄리티·배당 지표를 비교합니다.
-
-- **Web** · Next.js 15, React 19, TypeScript
-- **Data** · KIS Open API 시세, OpenDART 재무제표, FISIS 금융업 자본비율
-- **DB** · Supabase (PostgreSQL)에 종목별 시세 이력을 저장하고 재무평가 결과를 캐싱
-- **Cloud** · Vercel 배포, Vercel Cron으로 평일 장 마감 후 시세 자동 갱신
-
-[서비스 보기](https://qook-vqd.vercel.app/) · [GitHub](https://github.com/qooklab/qook-vqd)
-
-### Weiple Jobhub · 외국인 채용 플랫폼
-
-한국에서 일하려는 외국인을 위한 채용 플랫폼이자 기업 리뷰 서비스입니다.
-
-- **AI** · OpenAI Responses API (gpt-4.1-mini)로 자기소개 검토, 면접 리포트, 채용공고 초안, 추천서 작성 도움 제공
-- **Web** · Java 17, Spring Boot 3.3, PostgreSQL
-- **Cloud** · Amazon Lightsail 운영, GitHub Actions 배포
-
-[서비스 보기](https://jobhub.weiple.co.kr/) · 비공개 저장소
-
-### Thingcoding · 웹 기반 아두이노 코딩·회로 IDE
-
-브라우저에서 아두이노 회로를 그리고 코드를 작성·컴파일하는 교육용 웹 서비스입니다. 2017년에 만든 서비스에 2026년 12월 Claude Code와 함께 기능을 추가하고 개선했습니다.
-
-- **AI** · Claude Code (AI 코딩 도구)로 기능 추가와 개선 작업
-- **추가** · 회로 시뮬레이터(시리얼 모니터·플로터, 전압 측정, 배선 실수 안내), 아두이노 여러 대 동시 시뮬레이션과 보드 간 시리얼 통신, 나노·프로 미니·메가 2560 보드, 센서·모터 등 부품과 예제, PWA 설치
-- **개선** · 휴대폰·터치 화면 지원, 정적 리소스 캐시와 로딩 속도, 회원 탈퇴 API 본인 확인, 요청 로그, 관리자 화면 개편
-- **Web** · Java 8, Spring Boot, JPA, WebSocket
-- **Cloud** · OCI VM에서 Docker Compose (메인, 관리자, Nginx)로 운영, Oracle DB
-
-[서비스 보기](https://thing.qook.io/) · [인프라 GitHub](https://github.com/atoplanet/thingcoding_infra) · 본체는 비공개 저장소
 
 ### 9oormthon 해커톤
 
