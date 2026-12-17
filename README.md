@@ -13,9 +13,11 @@
 | 구분 | 사용 기술 | 어디에 썼나 |
 |:---:|:---|:---|
 | AI | Groq API, Google Gemini API (OpenAI 호환 형식) | qook LLM 플레이그라운드: 두 제공사를 API 하나로 통합, 자동 전환(fallback) |
+| AI | Google Gemini API, Gemini CLI | 업무 말투 변환기: 메시지를 비즈니스 말투로 변환 |
 | AI | OpenAI Responses API (gpt-4.1-mini) | Weiple Jobhub: 자기소개 검토, 면접 리포트, 채용공고 초안, 추천서 작성 도움 |
 | AI | Claude Code (AI 코딩 도구) | Thingcoding: 회로 시뮬레이터 등 기능 추가와 개선 |
 | Cloud | Vercel (배포, Cron), Supabase (PostgreSQL) | Qook VQD: 서버리스 배포, 평일 시세 자동 수집, 이력 저장과 캐싱 |
+| Cloud | Firebase Hosting, Cloud Functions, Render | 업무 말투 변환기, qook LLM 플레이그라운드 배포 |
 | Cloud | Amazon Lightsail, GitHub Actions | Weiple Jobhub: 운영 서버, 배포 자동화 |
 | Cloud | OCI, GCP, AWS EC2 | 학습용 서버 인프라, 해커톤 배포 |
 
@@ -27,8 +29,19 @@ Groq와 Google Gemini를 OpenAI 호환 API 하나로 묶은 채팅·모델 비�
 
 - **AI** · Groq API, Google Gemini API. 한 제공사가 실패하면 다른 제공사로 자동 전환(fallback)
 - **Web** · React 19, Express 5, TypeScript
+- **Cloud** · Render 배포
 
-[GitHub](https://github.com/qooklab/qook-llm-playground)
+[서비스 보기](https://qook-llm-playground.onrender.com/) · [GitHub](https://github.com/qooklab/qook-llm-playground)
+
+### 업무 말투 변환기 · Gemini CLI 실습 앱
+
+편하게 쓴 메시지를 상사·동료·고객사에게 보낼 비즈니스 말투로 바꿔 주는 웹 앱입니다. Gemini CLI로 만든 실습 예제이고, 개발 과정과 실습 교안을 저장소에 함께 두었습니다.
+
+- **AI** · Google Gemini API (gemini-2.5-flash, 실패하면 다음 모델로 전환), 개발은 Gemini CLI
+- **Web** · HTML, CSS, JavaScript, Python
+- **Cloud** · Firebase Hosting, Cloud Functions (서울 리전)
+
+[서비스 보기](https://jemini-cli-1127-3b7cf.firebaseapp.com/) · [GitHub](https://github.com/qooklab/Gemini_CLI_APP_Ex1)
 
 ### Qook VQD · 국내 주식 분석 대시보드
 
