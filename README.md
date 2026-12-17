@@ -25,6 +25,8 @@
 
 ### Thingcoding · 웹 기반 아두이노 코딩·회로 IDE
 
+![Claude Code](https://img.shields.io/badge/Claude_Code-D97757?style=flat-square&logo=claude&logoColor=white) ![Java](https://img.shields.io/badge/Java-437291?style=flat-square&logo=openjdk&logoColor=white) ![Spring Boot](https://img.shields.io/badge/Spring_Boot-6DB33F?style=flat-square&logo=springboot&logoColor=white) ![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white) ![Nginx](https://img.shields.io/badge/Nginx-009639?style=flat-square&logo=nginx&logoColor=white) ![Oracle Cloud](https://img.shields.io/badge/Oracle_Cloud-F80000?style=flat-square)
+
 브라우저에서 아두이노 회로를 그리고 코드를 작성·컴파일하는 교육용 웹 서비스입니다. 2017년에 만든 서비스에 2026년 12월 Claude Code와 함께 기능을 추가하고 개선했습니다.
 
 - **AI** · Claude Code (AI 코딩 도구)로 기능 추가와 개선 작업
@@ -37,6 +39,8 @@
 
 ### Weiple Jobhub · 외국인 채용 플랫폼
 
+![OpenAI API](https://img.shields.io/badge/OpenAI_API-412991?style=flat-square) ![Java](https://img.shields.io/badge/Java-437291?style=flat-square&logo=openjdk&logoColor=white) ![Spring Boot](https://img.shields.io/badge/Spring_Boot-6DB33F?style=flat-square&logo=springboot&logoColor=white) ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white) ![Amazon Lightsail](https://img.shields.io/badge/Amazon_Lightsail-FF9900?style=flat-square) ![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2088FF?style=flat-square&logo=githubactions&logoColor=white)
+
 한국에서 일하려는 외국인을 위한 채용 플랫폼이자 기업 리뷰 서비스입니다.
 
 - **AI** · OpenAI Responses API (gpt-4.1-mini)로 자기소개 검토, 면접 리포트, 채용공고 초안, 추천서 작성 도움 제공
@@ -46,6 +50,8 @@
 [서비스 보기](https://jobhub.weiple.co.kr/) · 비공개 저장소
 
 ### Qook VQD · 국내 주식 분석 대시보드
+
+![Next.js](https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=nextdotjs&logoColor=white) ![React](https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=white) ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white) ![Supabase](https://img.shields.io/badge/Supabase-3FCF8E?style=flat-square&logo=supabase&logoColor=white) ![Vercel](https://img.shields.io/badge/Vercel-000000?style=flat-square&logo=vercel&logoColor=white)
 
 한국투자증권 시세와 OpenDART 재무 데이터를 연동해 코스피·코스닥에서 최대 30개 후보 종목을 선별하고, 종목별 가치·퀄리티·배당 지표를 비교합니다.
 
@@ -57,6 +63,8 @@
 [서비스 보기](https://qook-vqd.vercel.app/) · [GitHub](https://github.com/qooklab/qook-vqd)
 
 ### qook LLM 플레이그라운드 · 무료 LLM 통합 API와 채팅
+
+![Groq API](https://img.shields.io/badge/Groq_API-F55036?style=flat-square) ![Gemini API](https://img.shields.io/badge/Gemini_API-8E75B2?style=flat-square&logo=googlegemini&logoColor=white) ![React](https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=white) ![Express](https://img.shields.io/badge/Express-000000?style=flat-square&logo=express&logoColor=white) ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white) ![Render](https://img.shields.io/badge/Render-000000?style=flat-square&logo=render&logoColor=white)
 
 Groq와 Google Gemini를 OpenAI 호환 API 하나로 묶은 채팅·모델 비교 웹 앱입니다.
 
@@ -70,6 +78,8 @@ $\color{red}{\textsf{※ 개인 계정용이라 접속하면 전체 구성만 �
 
 ### 업무 말투 변환기 · Gemini CLI 실습 앱
 
+![Gemini API](https://img.shields.io/badge/Gemini_API-8E75B2?style=flat-square&logo=googlegemini&logoColor=white) ![Gemini CLI](https://img.shields.io/badge/Gemini_CLI-8E75B2?style=flat-square&logo=googlegemini&logoColor=white) ![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white) ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black) ![Firebase](https://img.shields.io/badge/Firebase-DD2C00?style=flat-square&logo=firebase&logoColor=white)
+
 편하게 쓴 메시지를 상사·동료·고객사에게 보낼 비즈니스 말투로 바꿔 주는 웹 앱입니다. Gemini CLI로 만든 실습 예제이고, 개발 과정과 실습 교안을 저장소에 함께 두었습니다.
 
 $\color{red}{\textsf{※ 유료 서비스 제한으로 현재 서비스를 막아 두었습니다.}}$
@@ -81,6 +91,8 @@ $\color{red}{\textsf{※ 유료 서비스 제한으로 현재 서비스를 막�
 [서비스 보기](https://jemini-cli-1127-3b7cf.firebaseapp.com/) · [GitHub](https://github.com/qooklab/Gemini_CLI_APP_Ex1)
 
 ### 9oormthon 해커톤
+
+![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white) ![Kubernetes](https://img.shields.io/badge/Kubernetes-326CE5?style=flat-square&logo=kubernetes&logoColor=white) ![Java](https://img.shields.io/badge/Java-437291?style=flat-square&logo=openjdk&logoColor=white) ![Spring](https://img.shields.io/badge/Spring-6DB33F?style=flat-square&logo=spring&logoColor=white) ![MariaDB](https://img.shields.io/badge/MariaDB-003545?style=flat-square&logo=mariadb&logoColor=white)
 
 2024년 12월 참가, Backend 포지션.
 
